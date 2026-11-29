@@ -1,0 +1,71 @@
+.block-container {max-width:1120px;padding-top:3.4rem;padding-bottom:3rem}
+.mast,.summary > div,.bay {
+    font-family: "Inter", "Segoe UI", sans-serif;
+    border:1px solid #cddbd6;
+}
+.mast {
+    display:flex;justify-content:space-between;align-items:end;gap:20px;
+    background:#eaf1ed;color:#243d37;border-radius:20px;
+    padding:clamp(20px,4vw,40px);margin-bottom:16px;
+}
+.mast small,.summary small {font-size:.8rem;font-weight:700;letter-spacing:.09em}
+.mast h1 {color:#243d37;font-size:clamp(2.5rem,6vw,4rem);line-height:1;margin:10px 0;padding:0}
+.mast p {margin:0;font-size:1.18rem;color:#405952}
+.campus-meta {border-left:1px solid #aabfb6;padding-left:20px}
+.campus-meta strong,.campus-meta span {display:block}
+.campus-meta span {margin-top:4px;color:#405952}
+[data-testid="stRadio"] label p {font-size:1.05rem;font-weight:600}
+[data-testid="stRadio"] [role="radiogroup"] {gap:.6rem 1.4rem;flex-wrap:wrap}
+.summary {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:8px 0 16px}
+.summary > div {background:#f2f5f3;border-radius:14px;padding:clamp(10px,2vw,20px);color:#243d37}
+.summary > div:first-child {background:#e5f0ea}
+.summary b {display:block;font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;margin-top:8px}
+.lot {display:grid;grid-template-columns:repeat(auto-fit,minmax(78px,1fr));gap:9px;margin:16px 0 24px}
+.bay {display:grid;place-content:center;text-align:center;min-height:74px;border-radius:10px}
+.bay b {font-size:1.13rem}
+.bay small {font-size:.82rem}
+.Free {background:#e9f3ee;color:#285045}
+.Occupied {background:#f4ebe2;color:#60432d;border-color:#d9c5b2}
+[data-testid="stMetric"] {padding:12px 16px;border:1px solid #aebdb7;border-radius:12px}
+[data-testid="stButton"] button[kind="primary"] {background:#365e52;color:white;border-color:#365e52}
+[data-testid="stButton"] button[kind="primary"]:hover {background:#284b40;border-color:#284b40}
+@media(max-width:600px){.mast{align-items:start;flex-direction:column}.campus-meta{padding-left:0;border-left:0}.summary{gap:6px}}
+
+.sidebar-brand {background:#e5efe9;color:#243d37;border:1px solid #cadaD0;border-radius:16px;padding:20px;margin-bottom:18px}
+.sidebar-brand strong {display:block;font-size:1.65rem;letter-spacing:-.04em}
+.sidebar-brand small {font-size:.75rem;letter-spacing:.07em;font-weight:650}
+[data-testid="stSidebar"] [role="radiogroup"] {gap:8px}
+[data-testid="stSidebar"] [role="radiogroup"] label {padding:10px 12px;border-radius:9px}
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {background:#dcebe3;color:#243d37}
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) p {color:#243d37}
+
+/* CHRIST-inspired navy and gold, with a campus gallery image in the header. */
+.christ-brand {text-align:center;background:#fff;color:#132f50;border-color:#ded6c4}
+.christ-brand img {width:65px;height:65px;object-fit:contain;margin-bottom:8px}
+.christ-brand strong {font-family:Georgia,serif;font-size:2rem;line-height:1.1;letter-spacing:.08em}
+.christ-brand span,.christ-brand small {display:block}
+.christ-brand small {margin-top:10px;color:#79591e}
+.christ-hero {
+    background:linear-gradient(90deg,#102b49 12%,rgba(16,43,73,.91) 54%,rgba(16,43,73,.45)),
+        #183650 url('https://christuniversity.in/images/galler_1.jpg') center 42%/cover no-repeat;
+    min-height:245px;align-items:center;border:0;border-top:4px solid #bd9c54;color:#fff;
+}
+.christ-hero h1,.christ-hero p {color:#fff}
+.christ-hero small {color:#f3db9f}
+.christ-hero p {max-width:530px}
+.project-label {display:inline-block;margin-top:16px;color:#f4e3ba;font-size:.88rem}
+.summary > div {background:#f3f5f9;color:#142f50;border-color:#d7dfeb;border-top:3px solid #31577b}
+.summary > div:first-child {background:#f8f2e5;border-top-color:#ad8a42}
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {background:#e6edf6;border-left:3px solid #ad8a42}
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) p {color:#142f50}
+[data-testid="stButton"] button[kind="primary"] {background:#193b5e;border-color:#193b5e}
+[data-testid="stButton"] button[kind="primary"]:hover {background:#102b49;border-color:#102b49}
+
+.bay {transition:background-color .2s ease,border-color .2s ease}
+.vehicle-lane {background:#edf2f7;border-bottom:2px dashed #879cb4;border-radius:9px;overflow:hidden;padding:5px 12px}
+.vehicle-lane span {display:block;width:max-content;font-size:1.7rem;line-height:1.4;transform:scaleX(-1)}
+.vehicle-lane.arrival span {animation:park-in .85s ease-out both}
+.vehicle-lane.departure span {animation:park-out .85s ease-in both}
+@keyframes park-in {from{margin-left:-45px}to{margin-left:46%}}
+@keyframes park-out {from{margin-left:46%}to{margin-left:100%}}
+@media(prefers-reduced-motion:reduce){.vehicle-lane span{animation:none!important;margin-left:46%}.bay{transition:none}}
